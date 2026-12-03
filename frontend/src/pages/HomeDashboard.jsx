@@ -73,9 +73,9 @@ export default function HomeDashboard({ onOpenEditor }) {
               <p className="mt-1.5 max-w-3xl text-xs leading-relaxed text-slate-300">
                 ADK Studio compiles both visual node graphs and Gemini-synthesized
                 natural-language specifications into a single validated Workflow IR
-                before generating standalone Google ADK Python applications. Phase 1
-                establishes the monorepo structure, FastAPI health service, PostgreSQL
-                Docker Compose configuration, and live frontend-to-backend integration.
+                before generating standalone Google ADK Python applications. ADK Studio
+                combines a React Flow visual editor, FastAPI backend, MongoDB persistence,
+                and live frontend-to-backend health diagnostics.
               </p>
             </div>
           </div>
